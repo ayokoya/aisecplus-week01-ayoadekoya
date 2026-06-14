@@ -3,16 +3,16 @@
 ## Incident Name  
 Samsung employees leaking source code into ChatGPT (2023)
 ## What happened?   
-Employees leaked confidential data in under a month by pasting it as input for ChatGPT.
+Employees leaked confidential data in under a month by pasting it into ChatGPT.
 ## How did the attack work?   
 1. The Samsung data leaks happened because the consumer version of ChatGPT automatically saves everything you type to train its AI model.
-2. One engineer uploaded proprietary source code into ChatGPT with the aim of trying to debug an error and optimise the code.
-3. Another employee uploaded the recording of a meeting inorder to generate a summary. 
+2. One engineer uploaded proprietary source code into ChatGPT to try to debug an error and optimize the code.
+3. Another employee uploaded the recording of a meeting to generate a summary.
 4. Then a third employee uploaded chip manufacturing measurements to get yield calculations.
 5. Because Samsung was using the free, public version of ChatGPT, they had no corporate privacy agreements or security controls in place to prevent their data from being stored in OpenAI's servers.
 ## Threat mapping   
-1. **NIST FAMILY Control Family 15 - Personally Identifiable Information Processing and Transparency** which helps protect sensitive data by emphasising privacy and consent.
-2. **OWASP LLM02 - Sensitive Information Disclosure** which involves a model revealing data it shouldn'y because it has memeorized and can now reproduce the sensitive data from it's training set.
+1. **NIST FAMILY Control Family 15 - Personally Identifiable Information Processing and Transparency**, which helps protect sensitive data by emphasizing privacy and consent.
+2. **OWASP LLM02 - Sensitive Information Disclosure**, which involves a model revealing data it shouldn't because it has memorized and can now reproduce the sensitive data from its training set.
 ## What was the impact?   
 Proprietary and sensitive Samsung information was stored on an OpenAI server because OpenAI’s terms of service clearly stated that the system saves user chats to train future versions of the AI.
 ## How could it be prevented?   
